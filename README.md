@@ -250,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/ayush-kumar481/Leetcode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/ayush-kumar481/Leetcode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ayush-kumar481/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0319-bulb-switcher](https://github.com/ayush-kumar481/Leetcode/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ayush-kumar481/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0989-add-to-array-form-of-integer](https://github.com/ayush-kumar481/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [1201-ugly-number-iii](https://github.com/ayush-kumar481/Leetcode/tree/master/1201-ugly-number-iii) |
@@ -474,4 +475,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/ayush-kumar481/Leetcode/tree/master/1201-ugly-number-iii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/ayush-kumar481/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
